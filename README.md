@@ -52,7 +52,7 @@ The service uses the following in-memory dataset:
 ##  Usage Example
 ### Request
 
-POST `/host/credit-card-payment-api/payment-status`
+POST `/credit-card-payment-api/payment-status`
 
 ```json
 {
@@ -107,4 +107,6 @@ This service is consumed by the **room-reservation-service**:
 * Add authentication & security
 * Implement retry and circuit breaker
 * Add audit logging
+
+## Swagger link : http://localhost:9090/swagger-ui/index.html
 
